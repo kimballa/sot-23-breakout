@@ -3769,6 +3769,436 @@
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
+        "name": "Board_45-0.15mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_45-0.25mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.5,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_45-0.50mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_45-Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_45-Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_46-0.15mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_46-0.25mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.5,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_46-0.50mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_46-Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_46-Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_47-0.15mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_47-0.25mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.5,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_47-0.50mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_47-Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_47-Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_48-0.15mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_48-0.25mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.5,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_48-0.50mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_48-Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_48-Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_49-0.15mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_49-0.25mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.5,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_49-0.50mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_49-Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_49-Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
         "name": "Board_5-0.15mm",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
@@ -3839,6 +4269,350 @@
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
         "name": "Board_5-Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_50-0.15mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_50-0.25mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.5,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_50-0.50mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_50-Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_50-Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_51-0.15mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_51-0.25mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.5,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_51-0.50mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_51-Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_51-Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_52-0.15mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_52-0.25mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.5,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_52-0.50mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_52-Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_52-Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_53-0.15mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_53-0.25mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.5,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_53-0.50mm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_53-Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Board_53-Power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
@@ -4217,11 +4991,11 @@
     "netclass_patterns": [
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-Net-(J2-Pin_1)"
+        "pattern": "Board_0-Net-(J1-Pin_1)"
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-Net-(J1-Pin_1)"
+        "pattern": "Board_0-Net-(J2-Pin_1)"
       },
       {
         "netclass": "Board_0-Default",
@@ -4229,7 +5003,7 @@
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-Net-(J2-Pin_2)"
+        "pattern": "Board_0-Net-(J1-Pin_2)"
       },
       {
         "netclass": "Board_0-Default",
@@ -4237,7 +5011,7 @@
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-Net-(J1-Pin_2)"
+        "pattern": "Board_0-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_0-Power",
@@ -4257,7 +5031,11 @@
       },
       {
         "netclass": "Board_1-Default",
-        "pattern": "Board_1-Net-(J1-Pin_2)"
+        "pattern": "Board_1-Net-(J2-Pin_1)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_1-Default",
@@ -4265,15 +5043,11 @@
       },
       {
         "netclass": "Board_1-Default",
+        "pattern": "Board_1-Net-(J1-Pin_2)"
+      },
+      {
+        "netclass": "Board_1-Default",
         "pattern": "Board_1-Net-(J2-Pin_3)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-Net-(J2-Pin_1)"
-      },
-      {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_1-Default",
@@ -4297,7 +5071,7 @@
       },
       {
         "netclass": "Board_2-Default",
-        "pattern": "Board_2-Net-(J2-Pin_1)"
+        "pattern": "Board_2-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_2-Default",
@@ -4305,7 +5079,11 @@
       },
       {
         "netclass": "Board_2-Default",
-        "pattern": "Board_2-Net-(J2-Pin_2)"
+        "pattern": "Board_2-Net-(J1-Pin_2)"
+      },
+      {
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-Net-(J2-Pin_1)"
       },
       {
         "netclass": "Board_2-Default",
@@ -4313,11 +5091,7 @@
       },
       {
         "netclass": "Board_2-Default",
-        "pattern": "Board_2-Net-(J1-Pin_2)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-Net-(J2-Pin_3)"
+        "pattern": "Board_2-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_2-Power",
@@ -4337,19 +5111,7 @@
       },
       {
         "netclass": "Board_3-Default",
-        "pattern": "Board_3-Net-(J1-Pin_2)"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-Net-(J1-Pin_1)"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-Net-(J2-Pin_3)"
-      },
-      {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-Net-(J1-Pin_3)"
+        "pattern": "Board_3-Net-(J2-Pin_1)"
       },
       {
         "netclass": "Board_3-Default",
@@ -4357,7 +5119,19 @@
       },
       {
         "netclass": "Board_3-Default",
-        "pattern": "Board_3-Net-(J2-Pin_1)"
+        "pattern": "Board_3-Net-(J1-Pin_1)"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-Net-(J1-Pin_3)"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-Net-(J1-Pin_2)"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_3-Power",
@@ -4377,15 +5151,15 @@
       },
       {
         "netclass": "Board_4-Default",
-        "pattern": "Board_4-Net-(J2-Pin_3)"
+        "pattern": "Board_4-Net-(J1-Pin_2)"
+      },
+      {
+        "netclass": "Board_4-Default",
+        "pattern": "Board_4-Net-(J1-Pin_3)"
       },
       {
         "netclass": "Board_4-Default",
         "pattern": "Board_4-Net-(J2-Pin_2)"
-      },
-      {
-        "netclass": "Board_4-Default",
-        "pattern": "Board_4-Net-(J1-Pin_2)"
       },
       {
         "netclass": "Board_4-Default",
@@ -4397,7 +5171,7 @@
       },
       {
         "netclass": "Board_4-Default",
-        "pattern": "Board_4-Net-(J1-Pin_3)"
+        "pattern": "Board_4-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_4-Power",
@@ -4417,15 +5191,7 @@
       },
       {
         "netclass": "Board_5-Default",
-        "pattern": "Board_5-Net-(J2-Pin_3)"
-      },
-      {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-Net-(J1-Pin_1)"
-      },
-      {
-        "netclass": "Board_5-Default",
-        "pattern": "Board_5-Net-(J2-Pin_1)"
+        "pattern": "Board_5-Net-(J1-Pin_3)"
       },
       {
         "netclass": "Board_5-Default",
@@ -4433,11 +5199,19 @@
       },
       {
         "netclass": "Board_5-Default",
+        "pattern": "Board_5-Net-(J2-Pin_1)"
+      },
+      {
+        "netclass": "Board_5-Default",
         "pattern": "Board_5-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_5-Default",
-        "pattern": "Board_5-Net-(J1-Pin_3)"
+        "pattern": "Board_5-Net-(J1-Pin_1)"
+      },
+      {
+        "netclass": "Board_5-Default",
+        "pattern": "Board_5-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_5-Power",
@@ -4461,6 +5235,10 @@
       },
       {
         "netclass": "Board_6-Default",
+        "pattern": "Board_6-Net-(J1-Pin_2)"
+      },
+      {
+        "netclass": "Board_6-Default",
         "pattern": "Board_6-Net-(J2-Pin_3)"
       },
       {
@@ -4469,15 +5247,11 @@
       },
       {
         "netclass": "Board_6-Default",
-        "pattern": "Board_6-Net-(J1-Pin_1)"
-      },
-      {
-        "netclass": "Board_6-Default",
         "pattern": "Board_6-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_6-Default",
-        "pattern": "Board_6-Net-(J1-Pin_2)"
+        "pattern": "Board_6-Net-(J1-Pin_1)"
       },
       {
         "netclass": "Board_6-Power",
@@ -4501,7 +5275,7 @@
       },
       {
         "netclass": "Board_7-Default",
-        "pattern": "Board_7-Net-(J1-Pin_3)"
+        "pattern": "Board_7-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_7-Default",
@@ -4509,15 +5283,15 @@
       },
       {
         "netclass": "Board_7-Default",
-        "pattern": "Board_7-Net-(J2-Pin_3)"
+        "pattern": "Board_7-Net-(J2-Pin_2)"
+      },
+      {
+        "netclass": "Board_7-Default",
+        "pattern": "Board_7-Net-(J1-Pin_3)"
       },
       {
         "netclass": "Board_7-Default",
         "pattern": "Board_7-Net-(J1-Pin_2)"
-      },
-      {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_7-Power",
@@ -4541,6 +5315,14 @@
       },
       {
         "netclass": "Board_8-Default",
+        "pattern": "Board_8-Net-(J1-Pin_2)"
+      },
+      {
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-Net-(J1-Pin_3)"
+      },
+      {
+        "netclass": "Board_8-Default",
         "pattern": "Board_8-Net-(J1-Pin_1)"
       },
       {
@@ -4550,14 +5332,6 @@
       {
         "netclass": "Board_8-Default",
         "pattern": "Board_8-Net-(J2-Pin_3)"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-Net-(J1-Pin_3)"
-      },
-      {
-        "netclass": "Board_8-Default",
-        "pattern": "Board_8-Net-(J1-Pin_2)"
       },
       {
         "netclass": "Board_8-Power",
@@ -4577,19 +5351,7 @@
       },
       {
         "netclass": "Board_9-Default",
-        "pattern": "Board_9-Net-(J2-Pin_2)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-Net-(J1-Pin_3)"
-      },
-      {
-        "netclass": "Board_9-Default",
         "pattern": "Board_9-Net-(J2-Pin_1)"
-      },
-      {
-        "netclass": "Board_9-Default",
-        "pattern": "Board_9-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_9-Default",
@@ -4597,7 +5359,19 @@
       },
       {
         "netclass": "Board_9-Default",
+        "pattern": "Board_9-Net-(J1-Pin_3)"
+      },
+      {
+        "netclass": "Board_9-Default",
         "pattern": "Board_9-Net-(J1-Pin_2)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-Net-(J2-Pin_2)"
+      },
+      {
+        "netclass": "Board_9-Default",
+        "pattern": "Board_9-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_9-Power",
@@ -4617,15 +5391,15 @@
       },
       {
         "netclass": "Board_10-Default",
+        "pattern": "Board_10-Net-(J2-Pin_1)"
+      },
+      {
+        "netclass": "Board_10-Default",
         "pattern": "Board_10-Net-(J1-Pin_1)"
       },
       {
         "netclass": "Board_10-Default",
         "pattern": "Board_10-Net-(J2-Pin_2)"
-      },
-      {
-        "netclass": "Board_10-Default",
-        "pattern": "Board_10-Net-(J2-Pin_1)"
       },
       {
         "netclass": "Board_10-Default",
@@ -4657,15 +5431,15 @@
       },
       {
         "netclass": "Board_11-Default",
+        "pattern": "Board_11-Net-(J2-Pin_2)"
+      },
+      {
+        "netclass": "Board_11-Default",
+        "pattern": "Board_11-Net-(J1-Pin_2)"
+      },
+      {
+        "netclass": "Board_11-Default",
         "pattern": "Board_11-Net-(J2-Pin_3)"
-      },
-      {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-Net-(J1-Pin_3)"
-      },
-      {
-        "netclass": "Board_11-Default",
-        "pattern": "Board_11-Net-(J2-Pin_1)"
       },
       {
         "netclass": "Board_11-Default",
@@ -4673,11 +5447,11 @@
       },
       {
         "netclass": "Board_11-Default",
-        "pattern": "Board_11-Net-(J2-Pin_2)"
+        "pattern": "Board_11-Net-(J2-Pin_1)"
       },
       {
         "netclass": "Board_11-Default",
-        "pattern": "Board_11-Net-(J1-Pin_2)"
+        "pattern": "Board_11-Net-(J1-Pin_3)"
       },
       {
         "netclass": "Board_11-Power",
@@ -4701,10 +5475,6 @@
       },
       {
         "netclass": "Board_12-Default",
-        "pattern": "Board_12-Net-(J2-Pin_2)"
-      },
-      {
-        "netclass": "Board_12-Default",
         "pattern": "Board_12-Net-(J1-Pin_1)"
       },
       {
@@ -4714,6 +5484,10 @@
       {
         "netclass": "Board_12-Default",
         "pattern": "Board_12-Net-(J2-Pin_1)"
+      },
+      {
+        "netclass": "Board_12-Default",
+        "pattern": "Board_12-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_12-Default",
@@ -4745,19 +5519,19 @@
       },
       {
         "netclass": "Board_13-Default",
-        "pattern": "Board_13-Net-(J1-Pin_3)"
-      },
-      {
-        "netclass": "Board_13-Default",
         "pattern": "Board_13-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_13-Default",
-        "pattern": "Board_13-Net-(J1-Pin_2)"
+        "pattern": "Board_13-Net-(J1-Pin_3)"
       },
       {
         "netclass": "Board_13-Default",
         "pattern": "Board_13-Net-(J2-Pin_2)"
+      },
+      {
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-Net-(J1-Pin_2)"
       },
       {
         "netclass": "Board_13-Power",
@@ -4777,19 +5551,11 @@
       },
       {
         "netclass": "Board_14-Default",
-        "pattern": "Board_14-Net-(J2-Pin_2)"
-      },
-      {
-        "netclass": "Board_14-Default",
         "pattern": "Board_14-Net-(J2-Pin_1)"
       },
       {
         "netclass": "Board_14-Default",
-        "pattern": "Board_14-Net-(J2-Pin_3)"
-      },
-      {
-        "netclass": "Board_14-Default",
-        "pattern": "Board_14-Net-(J1-Pin_3)"
+        "pattern": "Board_14-Net-(J1-Pin_1)"
       },
       {
         "netclass": "Board_14-Default",
@@ -4797,7 +5563,15 @@
       },
       {
         "netclass": "Board_14-Default",
-        "pattern": "Board_14-Net-(J1-Pin_1)"
+        "pattern": "Board_14-Net-(J1-Pin_3)"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-Net-(J2-Pin_3)"
+      },
+      {
+        "netclass": "Board_14-Default",
+        "pattern": "Board_14-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_14-Power",
@@ -4817,10 +5591,6 @@
       },
       {
         "netclass": "Board_15-Default",
-        "pattern": "Board_15-Net-(J2-Pin_3)"
-      },
-      {
-        "netclass": "Board_15-Default",
         "pattern": "Board_15-Net-(J2-Pin_1)"
       },
       {
@@ -4829,15 +5599,19 @@
       },
       {
         "netclass": "Board_15-Default",
-        "pattern": "Board_15-Net-(J2-Pin_2)"
-      },
-      {
-        "netclass": "Board_15-Default",
         "pattern": "Board_15-Net-(J1-Pin_2)"
       },
       {
         "netclass": "Board_15-Default",
+        "pattern": "Board_15-Net-(J2-Pin_3)"
+      },
+      {
+        "netclass": "Board_15-Default",
         "pattern": "Board_15-Net-(J1-Pin_3)"
+      },
+      {
+        "netclass": "Board_15-Default",
+        "pattern": "Board_15-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_15-Power",
@@ -4857,11 +5631,11 @@
       },
       {
         "netclass": "Board_16-Default",
-        "pattern": "Board_16-Net-(J1-Pin_1)"
+        "pattern": "Board_16-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_16-Default",
-        "pattern": "Board_16-Net-(J2-Pin_2)"
+        "pattern": "Board_16-Net-(J2-Pin_1)"
       },
       {
         "netclass": "Board_16-Default",
@@ -4873,11 +5647,11 @@
       },
       {
         "netclass": "Board_16-Default",
-        "pattern": "Board_16-Net-(J2-Pin_3)"
+        "pattern": "Board_16-Net-(J1-Pin_1)"
       },
       {
         "netclass": "Board_16-Default",
-        "pattern": "Board_16-Net-(J2-Pin_1)"
+        "pattern": "Board_16-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_16-Power",
@@ -4897,11 +5671,11 @@
       },
       {
         "netclass": "Board_17-Default",
-        "pattern": "Board_17-Net-(J1-Pin_3)"
+        "pattern": "Board_17-Net-(J2-Pin_1)"
       },
       {
         "netclass": "Board_17-Default",
-        "pattern": "Board_17-Net-(J2-Pin_3)"
+        "pattern": "Board_17-Net-(J1-Pin_3)"
       },
       {
         "netclass": "Board_17-Default",
@@ -4909,7 +5683,7 @@
       },
       {
         "netclass": "Board_17-Default",
-        "pattern": "Board_17-Net-(J2-Pin_1)"
+        "pattern": "Board_17-Net-(J1-Pin_1)"
       },
       {
         "netclass": "Board_17-Default",
@@ -4917,7 +5691,7 @@
       },
       {
         "netclass": "Board_17-Default",
-        "pattern": "Board_17-Net-(J1-Pin_1)"
+        "pattern": "Board_17-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_17-Power",
@@ -4941,11 +5715,11 @@
       },
       {
         "netclass": "Board_18-Default",
-        "pattern": "Board_18-Net-(J2-Pin_3)"
+        "pattern": "Board_18-Net-(J1-Pin_3)"
       },
       {
         "netclass": "Board_18-Default",
-        "pattern": "Board_18-Net-(J1-Pin_1)"
+        "pattern": "Board_18-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_18-Default",
@@ -4953,7 +5727,7 @@
       },
       {
         "netclass": "Board_18-Default",
-        "pattern": "Board_18-Net-(J1-Pin_3)"
+        "pattern": "Board_18-Net-(J1-Pin_1)"
       },
       {
         "netclass": "Board_18-Default",
@@ -4977,7 +5751,11 @@
       },
       {
         "netclass": "Board_19-Default",
-        "pattern": "Board_19-Net-(J1-Pin_3)"
+        "pattern": "Board_19-Net-(J1-Pin_2)"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_19-Default",
@@ -4985,7 +5763,7 @@
       },
       {
         "netclass": "Board_19-Default",
-        "pattern": "Board_19-Net-(J1-Pin_2)"
+        "pattern": "Board_19-Net-(J1-Pin_3)"
       },
       {
         "netclass": "Board_19-Default",
@@ -4994,10 +5772,6 @@
       {
         "netclass": "Board_19-Default",
         "pattern": "Board_19-Net-(J2-Pin_3)"
-      },
-      {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_19-Power",
@@ -5017,7 +5791,11 @@
       },
       {
         "netclass": "Board_20-Default",
-        "pattern": "Board_20-Net-(J2-Pin_2)"
+        "pattern": "Board_20-Net-(J2-Pin_1)"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-Net-(J1-Pin_3)"
       },
       {
         "netclass": "Board_20-Default",
@@ -5025,19 +5803,15 @@
       },
       {
         "netclass": "Board_20-Default",
-        "pattern": "Board_20-Net-(J1-Pin_1)"
-      },
-      {
-        "netclass": "Board_20-Default",
         "pattern": "Board_20-Net-(J1-Pin_2)"
       },
       {
         "netclass": "Board_20-Default",
-        "pattern": "Board_20-Net-(J2-Pin_1)"
+        "pattern": "Board_20-Net-(J1-Pin_1)"
       },
       {
         "netclass": "Board_20-Default",
-        "pattern": "Board_20-Net-(J1-Pin_3)"
+        "pattern": "Board_20-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_20-Power",
@@ -5057,7 +5831,7 @@
       },
       {
         "netclass": "Board_21-Default",
-        "pattern": "Board_21-Net-(J1-Pin_3)"
+        "pattern": "Board_21-Net-(J1-Pin_2)"
       },
       {
         "netclass": "Board_21-Default",
@@ -5065,7 +5839,11 @@
       },
       {
         "netclass": "Board_21-Default",
-        "pattern": "Board_21-Net-(J1-Pin_1)"
+        "pattern": "Board_21-Net-(J2-Pin_3)"
+      },
+      {
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-Net-(J1-Pin_3)"
       },
       {
         "netclass": "Board_21-Default",
@@ -5073,11 +5851,7 @@
       },
       {
         "netclass": "Board_21-Default",
-        "pattern": "Board_21-Net-(J2-Pin_3)"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-Net-(J1-Pin_2)"
+        "pattern": "Board_21-Net-(J1-Pin_1)"
       },
       {
         "netclass": "Board_21-Power",
@@ -5101,11 +5875,7 @@
       },
       {
         "netclass": "Board_22-Default",
-        "pattern": "Board_22-Net-(J2-Pin_1)"
-      },
-      {
-        "netclass": "Board_22-Default",
-        "pattern": "Board_22-Net-(J2-Pin_3)"
+        "pattern": "Board_22-Net-(J1-Pin_2)"
       },
       {
         "netclass": "Board_22-Default",
@@ -5113,11 +5883,15 @@
       },
       {
         "netclass": "Board_22-Default",
-        "pattern": "Board_22-Net-(J1-Pin_2)"
+        "pattern": "Board_22-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_22-Default",
         "pattern": "Board_22-Net-(J2-Pin_2)"
+      },
+      {
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-Net-(J2-Pin_1)"
       },
       {
         "netclass": "Board_22-Power",
@@ -5137,7 +5911,11 @@
       },
       {
         "netclass": "Board_23-Default",
-        "pattern": "Board_23-Net-(J1-Pin_3)"
+        "pattern": "Board_23-Net-(J2-Pin_1)"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_23-Default",
@@ -5149,15 +5927,11 @@
       },
       {
         "netclass": "Board_23-Default",
-        "pattern": "Board_23-Net-(J2-Pin_1)"
+        "pattern": "Board_23-Net-(J1-Pin_3)"
       },
       {
         "netclass": "Board_23-Default",
         "pattern": "Board_23-Net-(J1-Pin_2)"
-      },
-      {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_23-Power",
@@ -5177,7 +5951,7 @@
       },
       {
         "netclass": "Board_24-Default",
-        "pattern": "Board_24-Net-(J2-Pin_2)"
+        "pattern": "Board_24-Net-(J2-Pin_1)"
       },
       {
         "netclass": "Board_24-Default",
@@ -5185,19 +5959,19 @@
       },
       {
         "netclass": "Board_24-Default",
-        "pattern": "Board_24-Net-(J2-Pin_1)"
-      },
-      {
-        "netclass": "Board_24-Default",
-        "pattern": "Board_24-Net-(J1-Pin_2)"
-      },
-      {
-        "netclass": "Board_24-Default",
         "pattern": "Board_24-Net-(J1-Pin_1)"
       },
       {
         "netclass": "Board_24-Default",
+        "pattern": "Board_24-Net-(J2-Pin_2)"
+      },
+      {
+        "netclass": "Board_24-Default",
         "pattern": "Board_24-Net-(J1-Pin_3)"
+      },
+      {
+        "netclass": "Board_24-Default",
+        "pattern": "Board_24-Net-(J1-Pin_2)"
       },
       {
         "netclass": "Board_24-Power",
@@ -5217,15 +5991,15 @@
       },
       {
         "netclass": "Board_25-Default",
+        "pattern": "Board_25-Net-(J2-Pin_2)"
+      },
+      {
+        "netclass": "Board_25-Default",
+        "pattern": "Board_25-Net-(J1-Pin_3)"
+      },
+      {
+        "netclass": "Board_25-Default",
         "pattern": "Board_25-Net-(J2-Pin_1)"
-      },
-      {
-        "netclass": "Board_25-Default",
-        "pattern": "Board_25-Net-(J2-Pin_3)"
-      },
-      {
-        "netclass": "Board_25-Default",
-        "pattern": "Board_25-Net-(J1-Pin_1)"
       },
       {
         "netclass": "Board_25-Default",
@@ -5233,11 +6007,11 @@
       },
       {
         "netclass": "Board_25-Default",
-        "pattern": "Board_25-Net-(J2-Pin_2)"
+        "pattern": "Board_25-Net-(J1-Pin_1)"
       },
       {
         "netclass": "Board_25-Default",
-        "pattern": "Board_25-Net-(J1-Pin_3)"
+        "pattern": "Board_25-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_25-Power",
@@ -5257,6 +6031,10 @@
       },
       {
         "netclass": "Board_26-Default",
+        "pattern": "Board_26-Net-(J1-Pin_1)"
+      },
+      {
+        "netclass": "Board_26-Default",
         "pattern": "Board_26-Net-(J1-Pin_2)"
       },
       {
@@ -5269,15 +6047,11 @@
       },
       {
         "netclass": "Board_26-Default",
-        "pattern": "Board_26-Net-(J2-Pin_2)"
-      },
-      {
-        "netclass": "Board_26-Default",
         "pattern": "Board_26-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_26-Default",
-        "pattern": "Board_26-Net-(J1-Pin_1)"
+        "pattern": "Board_26-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_26-Power",
@@ -5297,19 +6071,7 @@
       },
       {
         "netclass": "Board_27-Default",
-        "pattern": "Board_27-Net-(J2-Pin_2)"
-      },
-      {
-        "netclass": "Board_27-Default",
-        "pattern": "Board_27-Net-(J1-Pin_3)"
-      },
-      {
-        "netclass": "Board_27-Default",
         "pattern": "Board_27-Net-(J1-Pin_2)"
-      },
-      {
-        "netclass": "Board_27-Default",
-        "pattern": "Board_27-Net-(J1-Pin_1)"
       },
       {
         "netclass": "Board_27-Default",
@@ -5318,6 +6080,18 @@
       {
         "netclass": "Board_27-Default",
         "pattern": "Board_27-Net-(J2-Pin_1)"
+      },
+      {
+        "netclass": "Board_27-Default",
+        "pattern": "Board_27-Net-(J1-Pin_3)"
+      },
+      {
+        "netclass": "Board_27-Default",
+        "pattern": "Board_27-Net-(J1-Pin_1)"
+      },
+      {
+        "netclass": "Board_27-Default",
+        "pattern": "Board_27-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_27-Power",
@@ -5337,15 +6111,11 @@
       },
       {
         "netclass": "Board_28-Default",
-        "pattern": "Board_28-Net-(J2-Pin_2)"
+        "pattern": "Board_28-Net-(J1-Pin_3)"
       },
       {
         "netclass": "Board_28-Default",
-        "pattern": "Board_28-Net-(J2-Pin_1)"
-      },
-      {
-        "netclass": "Board_28-Default",
-        "pattern": "Board_28-Net-(J1-Pin_2)"
+        "pattern": "Board_28-Net-(J1-Pin_1)"
       },
       {
         "netclass": "Board_28-Default",
@@ -5353,11 +6123,15 @@
       },
       {
         "netclass": "Board_28-Default",
-        "pattern": "Board_28-Net-(J1-Pin_3)"
+        "pattern": "Board_28-Net-(J1-Pin_2)"
       },
       {
         "netclass": "Board_28-Default",
-        "pattern": "Board_28-Net-(J1-Pin_1)"
+        "pattern": "Board_28-Net-(J2-Pin_2)"
+      },
+      {
+        "netclass": "Board_28-Default",
+        "pattern": "Board_28-Net-(J2-Pin_1)"
       },
       {
         "netclass": "Board_28-Power",
@@ -5377,15 +6151,7 @@
       },
       {
         "netclass": "Board_29-Default",
-        "pattern": "Board_29-Net-(J2-Pin_1)"
-      },
-      {
-        "netclass": "Board_29-Default",
         "pattern": "Board_29-Net-(J1-Pin_2)"
-      },
-      {
-        "netclass": "Board_29-Default",
-        "pattern": "Board_29-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_29-Default",
@@ -5393,11 +6159,19 @@
       },
       {
         "netclass": "Board_29-Default",
-        "pattern": "Board_29-Net-(J1-Pin_1)"
+        "pattern": "Board_29-Net-(J2-Pin_1)"
       },
       {
         "netclass": "Board_29-Default",
         "pattern": "Board_29-Net-(J1-Pin_3)"
+      },
+      {
+        "netclass": "Board_29-Default",
+        "pattern": "Board_29-Net-(J1-Pin_1)"
+      },
+      {
+        "netclass": "Board_29-Default",
+        "pattern": "Board_29-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_29-Power",
@@ -5417,11 +6191,7 @@
       },
       {
         "netclass": "Board_30-Default",
-        "pattern": "Board_30-Net-(J2-Pin_2)"
-      },
-      {
-        "netclass": "Board_30-Default",
-        "pattern": "Board_30-Net-(J2-Pin_1)"
+        "pattern": "Board_30-Net-(J1-Pin_2)"
       },
       {
         "netclass": "Board_30-Default",
@@ -5433,11 +6203,15 @@
       },
       {
         "netclass": "Board_30-Default",
-        "pattern": "Board_30-Net-(J1-Pin_2)"
+        "pattern": "Board_30-Net-(J1-Pin_3)"
       },
       {
         "netclass": "Board_30-Default",
-        "pattern": "Board_30-Net-(J1-Pin_3)"
+        "pattern": "Board_30-Net-(J2-Pin_2)"
+      },
+      {
+        "netclass": "Board_30-Default",
+        "pattern": "Board_30-Net-(J2-Pin_1)"
       },
       {
         "netclass": "Board_30-Power",
@@ -5457,15 +6231,11 @@
       },
       {
         "netclass": "Board_31-Default",
-        "pattern": "Board_31-Net-(J2-Pin_1)"
+        "pattern": "Board_31-Net-(J1-Pin_3)"
       },
       {
         "netclass": "Board_31-Default",
         "pattern": "Board_31-Net-(J1-Pin_2)"
-      },
-      {
-        "netclass": "Board_31-Default",
-        "pattern": "Board_31-Net-(J1-Pin_3)"
       },
       {
         "netclass": "Board_31-Default",
@@ -5474,6 +6244,10 @@
       {
         "netclass": "Board_31-Default",
         "pattern": "Board_31-Net-(J1-Pin_1)"
+      },
+      {
+        "netclass": "Board_31-Default",
+        "pattern": "Board_31-Net-(J2-Pin_1)"
       },
       {
         "netclass": "Board_31-Default",
@@ -5497,15 +6271,11 @@
       },
       {
         "netclass": "Board_32-Default",
+        "pattern": "Board_32-Net-(J2-Pin_2)"
+      },
+      {
+        "netclass": "Board_32-Default",
         "pattern": "Board_32-Net-(J1-Pin_3)"
-      },
-      {
-        "netclass": "Board_32-Default",
-        "pattern": "Board_32-Net-(J2-Pin_3)"
-      },
-      {
-        "netclass": "Board_32-Default",
-        "pattern": "Board_32-Net-(J1-Pin_2)"
       },
       {
         "netclass": "Board_32-Default",
@@ -5513,11 +6283,15 @@
       },
       {
         "netclass": "Board_32-Default",
-        "pattern": "Board_32-Net-(J2-Pin_1)"
+        "pattern": "Board_32-Net-(J1-Pin_2)"
       },
       {
         "netclass": "Board_32-Default",
-        "pattern": "Board_32-Net-(J2-Pin_2)"
+        "pattern": "Board_32-Net-(J2-Pin_3)"
+      },
+      {
+        "netclass": "Board_32-Default",
+        "pattern": "Board_32-Net-(J2-Pin_1)"
       },
       {
         "netclass": "Board_32-Power",
@@ -5541,6 +6315,10 @@
       },
       {
         "netclass": "Board_33-Default",
+        "pattern": "Board_33-Net-(J2-Pin_3)"
+      },
+      {
+        "netclass": "Board_33-Default",
         "pattern": "Board_33-Net-(J1-Pin_1)"
       },
       {
@@ -5549,15 +6327,11 @@
       },
       {
         "netclass": "Board_33-Default",
-        "pattern": "Board_33-Net-(J2-Pin_3)"
+        "pattern": "Board_33-Net-(J1-Pin_3)"
       },
       {
         "netclass": "Board_33-Default",
         "pattern": "Board_33-Net-(J2-Pin_1)"
-      },
-      {
-        "netclass": "Board_33-Default",
-        "pattern": "Board_33-Net-(J1-Pin_3)"
       },
       {
         "netclass": "Board_33-Power",
@@ -5577,10 +6351,6 @@
       },
       {
         "netclass": "Board_34-Default",
-        "pattern": "Board_34-Net-(J1-Pin_2)"
-      },
-      {
-        "netclass": "Board_34-Default",
         "pattern": "Board_34-Net-(J2-Pin_2)"
       },
       {
@@ -5589,11 +6359,15 @@
       },
       {
         "netclass": "Board_34-Default",
+        "pattern": "Board_34-Net-(J2-Pin_1)"
+      },
+      {
+        "netclass": "Board_34-Default",
         "pattern": "Board_34-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_34-Default",
-        "pattern": "Board_34-Net-(J2-Pin_1)"
+        "pattern": "Board_34-Net-(J1-Pin_2)"
       },
       {
         "netclass": "Board_34-Default",
@@ -5617,10 +6391,6 @@
       },
       {
         "netclass": "Board_35-Default",
-        "pattern": "Board_35-Net-(J1-Pin_3)"
-      },
-      {
-        "netclass": "Board_35-Default",
         "pattern": "Board_35-Net-(J1-Pin_2)"
       },
       {
@@ -5629,15 +6399,19 @@
       },
       {
         "netclass": "Board_35-Default",
+        "pattern": "Board_35-Net-(J2-Pin_1)"
+      },
+      {
+        "netclass": "Board_35-Default",
         "pattern": "Board_35-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_35-Default",
-        "pattern": "Board_35-Net-(J1-Pin_1)"
+        "pattern": "Board_35-Net-(J1-Pin_3)"
       },
       {
         "netclass": "Board_35-Default",
-        "pattern": "Board_35-Net-(J2-Pin_1)"
+        "pattern": "Board_35-Net-(J1-Pin_1)"
       },
       {
         "netclass": "Board_35-Power",
@@ -5657,7 +6431,7 @@
       },
       {
         "netclass": "Board_36-Default",
-        "pattern": "Board_36-Net-(J1-Pin_1)"
+        "pattern": "Board_36-Net-(J2-Pin_1)"
       },
       {
         "netclass": "Board_36-Default",
@@ -5665,15 +6439,15 @@
       },
       {
         "netclass": "Board_36-Default",
-        "pattern": "Board_36-Net-(J2-Pin_2)"
-      },
-      {
-        "netclass": "Board_36-Default",
         "pattern": "Board_36-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_36-Default",
-        "pattern": "Board_36-Net-(J2-Pin_1)"
+        "pattern": "Board_36-Net-(J1-Pin_1)"
+      },
+      {
+        "netclass": "Board_36-Default",
+        "pattern": "Board_36-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_36-Default",
@@ -5701,11 +6475,7 @@
       },
       {
         "netclass": "Board_37-Default",
-        "pattern": "Board_37-Net-(J2-Pin_1)"
-      },
-      {
-        "netclass": "Board_37-Default",
-        "pattern": "Board_37-Net-(J2-Pin_2)"
+        "pattern": "Board_37-Net-(J1-Pin_3)"
       },
       {
         "netclass": "Board_37-Default",
@@ -5713,11 +6483,15 @@
       },
       {
         "netclass": "Board_37-Default",
-        "pattern": "Board_37-Net-(J1-Pin_2)"
+        "pattern": "Board_37-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_37-Default",
-        "pattern": "Board_37-Net-(J1-Pin_3)"
+        "pattern": "Board_37-Net-(J2-Pin_1)"
+      },
+      {
+        "netclass": "Board_37-Default",
+        "pattern": "Board_37-Net-(J1-Pin_2)"
       },
       {
         "netclass": "Board_37-Power",
@@ -5737,11 +6511,7 @@
       },
       {
         "netclass": "Board_38-Default",
-        "pattern": "Board_38-Net-(J1-Pin_2)"
-      },
-      {
-        "netclass": "Board_38-Default",
-        "pattern": "Board_38-Net-(J2-Pin_1)"
+        "pattern": "Board_38-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_38-Default",
@@ -5753,7 +6523,11 @@
       },
       {
         "netclass": "Board_38-Default",
-        "pattern": "Board_38-Net-(J2-Pin_2)"
+        "pattern": "Board_38-Net-(J1-Pin_2)"
+      },
+      {
+        "netclass": "Board_38-Default",
+        "pattern": "Board_38-Net-(J2-Pin_1)"
       },
       {
         "netclass": "Board_38-Default",
@@ -5777,11 +6551,11 @@
       },
       {
         "netclass": "Board_39-Default",
-        "pattern": "Board_39-Net-(J2-Pin_3)"
+        "pattern": "Board_39-Net-(J1-Pin_1)"
       },
       {
         "netclass": "Board_39-Default",
-        "pattern": "Board_39-Net-(J2-Pin_2)"
+        "pattern": "Board_39-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_39-Default",
@@ -5789,15 +6563,15 @@
       },
       {
         "netclass": "Board_39-Default",
-        "pattern": "Board_39-Net-(J2-Pin_1)"
-      },
-      {
-        "netclass": "Board_39-Default",
         "pattern": "Board_39-Net-(J1-Pin_3)"
       },
       {
         "netclass": "Board_39-Default",
-        "pattern": "Board_39-Net-(J1-Pin_1)"
+        "pattern": "Board_39-Net-(J2-Pin_2)"
+      },
+      {
+        "netclass": "Board_39-Default",
+        "pattern": "Board_39-Net-(J2-Pin_1)"
       },
       {
         "netclass": "Board_39-Power",
@@ -5821,11 +6595,11 @@
       },
       {
         "netclass": "Board_40-Default",
-        "pattern": "Board_40-Net-(J1-Pin_2)"
+        "pattern": "Board_40-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_40-Default",
-        "pattern": "Board_40-Net-(J1-Pin_1)"
+        "pattern": "Board_40-Net-(J1-Pin_2)"
       },
       {
         "netclass": "Board_40-Default",
@@ -5837,7 +6611,7 @@
       },
       {
         "netclass": "Board_40-Default",
-        "pattern": "Board_40-Net-(J2-Pin_3)"
+        "pattern": "Board_40-Net-(J1-Pin_1)"
       },
       {
         "netclass": "Board_40-Power",
@@ -5861,15 +6635,11 @@
       },
       {
         "netclass": "Board_41-Default",
-        "pattern": "Board_41-Net-(J2-Pin_3)"
-      },
-      {
-        "netclass": "Board_41-Default",
         "pattern": "Board_41-Net-(J1-Pin_1)"
       },
       {
         "netclass": "Board_41-Default",
-        "pattern": "Board_41-Net-(J1-Pin_3)"
+        "pattern": "Board_41-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_41-Default",
@@ -5878,6 +6648,10 @@
       {
         "netclass": "Board_41-Default",
         "pattern": "Board_41-Net-(J2-Pin_2)"
+      },
+      {
+        "netclass": "Board_41-Default",
+        "pattern": "Board_41-Net-(J1-Pin_3)"
       },
       {
         "netclass": "Board_41-Power",
@@ -5897,7 +6671,7 @@
       },
       {
         "netclass": "Board_42-Default",
-        "pattern": "Board_42-Net-(J2-Pin_3)"
+        "pattern": "Board_42-Net-(J1-Pin_3)"
       },
       {
         "netclass": "Board_42-Default",
@@ -5905,11 +6679,11 @@
       },
       {
         "netclass": "Board_42-Default",
-        "pattern": "Board_42-Net-(J1-Pin_3)"
+        "pattern": "Board_42-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_42-Default",
-        "pattern": "Board_42-Net-(J2-Pin_1)"
+        "pattern": "Board_42-Net-(J2-Pin_2)"
       },
       {
         "netclass": "Board_42-Default",
@@ -5917,7 +6691,7 @@
       },
       {
         "netclass": "Board_42-Default",
-        "pattern": "Board_42-Net-(J2-Pin_2)"
+        "pattern": "Board_42-Net-(J2-Pin_1)"
       },
       {
         "netclass": "Board_42-Power",
@@ -5937,11 +6711,11 @@
       },
       {
         "netclass": "Board_43-Default",
-        "pattern": "Board_43-Net-(J2-Pin_1)"
+        "pattern": "Board_43-Net-(J1-Pin_2)"
       },
       {
         "netclass": "Board_43-Default",
-        "pattern": "Board_43-Net-(J1-Pin_2)"
+        "pattern": "Board_43-Net-(J1-Pin_1)"
       },
       {
         "netclass": "Board_43-Default",
@@ -5949,11 +6723,11 @@
       },
       {
         "netclass": "Board_43-Default",
-        "pattern": "Board_43-Net-(J2-Pin_3)"
+        "pattern": "Board_43-Net-(J2-Pin_1)"
       },
       {
         "netclass": "Board_43-Default",
-        "pattern": "Board_43-Net-(J1-Pin_1)"
+        "pattern": "Board_43-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_43-Default",
@@ -5977,15 +6751,7 @@
       },
       {
         "netclass": "Board_44-Default",
-        "pattern": "Board_44-Net-(J2-Pin_3)"
-      },
-      {
-        "netclass": "Board_44-Default",
-        "pattern": "Board_44-Net-(J2-Pin_1)"
-      },
-      {
-        "netclass": "Board_44-Default",
-        "pattern": "Board_44-Net-(J1-Pin_2)"
+        "pattern": "Board_44-Net-(J1-Pin_1)"
       },
       {
         "netclass": "Board_44-Default",
@@ -5993,11 +6759,19 @@
       },
       {
         "netclass": "Board_44-Default",
-        "pattern": "Board_44-Net-(J1-Pin_1)"
+        "pattern": "Board_44-Net-(J1-Pin_2)"
       },
       {
         "netclass": "Board_44-Default",
         "pattern": "Board_44-Net-(J2-Pin_2)"
+      },
+      {
+        "netclass": "Board_44-Default",
+        "pattern": "Board_44-Net-(J2-Pin_1)"
+      },
+      {
+        "netclass": "Board_44-Default",
+        "pattern": "Board_44-Net-(J2-Pin_3)"
       },
       {
         "netclass": "Board_44-Power",
@@ -6014,6 +6788,366 @@
       {
         "netclass": "Board_44-Power",
         "pattern": "Board_44-GND1"
+      },
+      {
+        "netclass": "Board_45-Default",
+        "pattern": "Board_45-Net-(J1-Pin_2)"
+      },
+      {
+        "netclass": "Board_45-Default",
+        "pattern": "Board_45-Net-(J2-Pin_1)"
+      },
+      {
+        "netclass": "Board_45-Default",
+        "pattern": "Board_45-Net-(J1-Pin_1)"
+      },
+      {
+        "netclass": "Board_45-Default",
+        "pattern": "Board_45-Net-(J2-Pin_3)"
+      },
+      {
+        "netclass": "Board_45-Default",
+        "pattern": "Board_45-Net-(J2-Pin_2)"
+      },
+      {
+        "netclass": "Board_45-Default",
+        "pattern": "Board_45-Net-(J1-Pin_3)"
+      },
+      {
+        "netclass": "Board_45-Power",
+        "pattern": "Board_45-Vcc+"
+      },
+      {
+        "netclass": "Board_45-Power",
+        "pattern": "Board_45-Vcc-"
+      },
+      {
+        "netclass": "Board_45-Power",
+        "pattern": "Board_45-GND"
+      },
+      {
+        "netclass": "Board_45-Power",
+        "pattern": "Board_45-GND1"
+      },
+      {
+        "netclass": "Board_46-Default",
+        "pattern": "Board_46-Net-(J2-Pin_2)"
+      },
+      {
+        "netclass": "Board_46-Default",
+        "pattern": "Board_46-Net-(J1-Pin_2)"
+      },
+      {
+        "netclass": "Board_46-Default",
+        "pattern": "Board_46-Net-(J2-Pin_1)"
+      },
+      {
+        "netclass": "Board_46-Default",
+        "pattern": "Board_46-Net-(J1-Pin_1)"
+      },
+      {
+        "netclass": "Board_46-Default",
+        "pattern": "Board_46-Net-(J1-Pin_3)"
+      },
+      {
+        "netclass": "Board_46-Default",
+        "pattern": "Board_46-Net-(J2-Pin_3)"
+      },
+      {
+        "netclass": "Board_46-Power",
+        "pattern": "Board_46-Vcc+"
+      },
+      {
+        "netclass": "Board_46-Power",
+        "pattern": "Board_46-Vcc-"
+      },
+      {
+        "netclass": "Board_46-Power",
+        "pattern": "Board_46-GND"
+      },
+      {
+        "netclass": "Board_46-Power",
+        "pattern": "Board_46-GND1"
+      },
+      {
+        "netclass": "Board_47-Default",
+        "pattern": "Board_47-Net-(J2-Pin_2)"
+      },
+      {
+        "netclass": "Board_47-Default",
+        "pattern": "Board_47-Net-(J2-Pin_3)"
+      },
+      {
+        "netclass": "Board_47-Default",
+        "pattern": "Board_47-Net-(J1-Pin_2)"
+      },
+      {
+        "netclass": "Board_47-Default",
+        "pattern": "Board_47-Net-(J1-Pin_1)"
+      },
+      {
+        "netclass": "Board_47-Default",
+        "pattern": "Board_47-Net-(J2-Pin_1)"
+      },
+      {
+        "netclass": "Board_47-Default",
+        "pattern": "Board_47-Net-(J1-Pin_3)"
+      },
+      {
+        "netclass": "Board_47-Power",
+        "pattern": "Board_47-Vcc+"
+      },
+      {
+        "netclass": "Board_47-Power",
+        "pattern": "Board_47-Vcc-"
+      },
+      {
+        "netclass": "Board_47-Power",
+        "pattern": "Board_47-GND"
+      },
+      {
+        "netclass": "Board_47-Power",
+        "pattern": "Board_47-GND1"
+      },
+      {
+        "netclass": "Board_48-Default",
+        "pattern": "Board_48-Net-(J1-Pin_3)"
+      },
+      {
+        "netclass": "Board_48-Default",
+        "pattern": "Board_48-Net-(J1-Pin_2)"
+      },
+      {
+        "netclass": "Board_48-Default",
+        "pattern": "Board_48-Net-(J2-Pin_3)"
+      },
+      {
+        "netclass": "Board_48-Default",
+        "pattern": "Board_48-Net-(J2-Pin_1)"
+      },
+      {
+        "netclass": "Board_48-Default",
+        "pattern": "Board_48-Net-(J1-Pin_1)"
+      },
+      {
+        "netclass": "Board_48-Default",
+        "pattern": "Board_48-Net-(J2-Pin_2)"
+      },
+      {
+        "netclass": "Board_48-Power",
+        "pattern": "Board_48-Vcc+"
+      },
+      {
+        "netclass": "Board_48-Power",
+        "pattern": "Board_48-Vcc-"
+      },
+      {
+        "netclass": "Board_48-Power",
+        "pattern": "Board_48-GND"
+      },
+      {
+        "netclass": "Board_48-Power",
+        "pattern": "Board_48-GND1"
+      },
+      {
+        "netclass": "Board_49-Default",
+        "pattern": "Board_49-Net-(J1-Pin_2)"
+      },
+      {
+        "netclass": "Board_49-Default",
+        "pattern": "Board_49-Net-(J2-Pin_3)"
+      },
+      {
+        "netclass": "Board_49-Default",
+        "pattern": "Board_49-Net-(J1-Pin_3)"
+      },
+      {
+        "netclass": "Board_49-Default",
+        "pattern": "Board_49-Net-(J1-Pin_1)"
+      },
+      {
+        "netclass": "Board_49-Default",
+        "pattern": "Board_49-Net-(J2-Pin_1)"
+      },
+      {
+        "netclass": "Board_49-Default",
+        "pattern": "Board_49-Net-(J2-Pin_2)"
+      },
+      {
+        "netclass": "Board_49-Power",
+        "pattern": "Board_49-Vcc+"
+      },
+      {
+        "netclass": "Board_49-Power",
+        "pattern": "Board_49-Vcc-"
+      },
+      {
+        "netclass": "Board_49-Power",
+        "pattern": "Board_49-GND"
+      },
+      {
+        "netclass": "Board_49-Power",
+        "pattern": "Board_49-GND1"
+      },
+      {
+        "netclass": "Board_50-Default",
+        "pattern": "Board_50-Net-(J1-Pin_1)"
+      },
+      {
+        "netclass": "Board_50-Default",
+        "pattern": "Board_50-Net-(J2-Pin_2)"
+      },
+      {
+        "netclass": "Board_50-Default",
+        "pattern": "Board_50-Net-(J2-Pin_1)"
+      },
+      {
+        "netclass": "Board_50-Default",
+        "pattern": "Board_50-Net-(J1-Pin_3)"
+      },
+      {
+        "netclass": "Board_50-Default",
+        "pattern": "Board_50-Net-(J2-Pin_3)"
+      },
+      {
+        "netclass": "Board_50-Default",
+        "pattern": "Board_50-Net-(J1-Pin_2)"
+      },
+      {
+        "netclass": "Board_50-Power",
+        "pattern": "Board_50-Vcc+"
+      },
+      {
+        "netclass": "Board_50-Power",
+        "pattern": "Board_50-Vcc-"
+      },
+      {
+        "netclass": "Board_50-Power",
+        "pattern": "Board_50-GND"
+      },
+      {
+        "netclass": "Board_50-Power",
+        "pattern": "Board_50-GND1"
+      },
+      {
+        "netclass": "Board_51-Default",
+        "pattern": "Board_51-Net-(J2-Pin_3)"
+      },
+      {
+        "netclass": "Board_51-Default",
+        "pattern": "Board_51-Net-(J1-Pin_3)"
+      },
+      {
+        "netclass": "Board_51-Default",
+        "pattern": "Board_51-Net-(J2-Pin_2)"
+      },
+      {
+        "netclass": "Board_51-Default",
+        "pattern": "Board_51-Net-(J1-Pin_2)"
+      },
+      {
+        "netclass": "Board_51-Default",
+        "pattern": "Board_51-Net-(J1-Pin_1)"
+      },
+      {
+        "netclass": "Board_51-Default",
+        "pattern": "Board_51-Net-(J2-Pin_1)"
+      },
+      {
+        "netclass": "Board_51-Power",
+        "pattern": "Board_51-Vcc+"
+      },
+      {
+        "netclass": "Board_51-Power",
+        "pattern": "Board_51-Vcc-"
+      },
+      {
+        "netclass": "Board_51-Power",
+        "pattern": "Board_51-GND"
+      },
+      {
+        "netclass": "Board_51-Power",
+        "pattern": "Board_51-GND1"
+      },
+      {
+        "netclass": "Board_52-Default",
+        "pattern": "Board_52-Net-(J1-Pin_3)"
+      },
+      {
+        "netclass": "Board_52-Default",
+        "pattern": "Board_52-Net-(J2-Pin_2)"
+      },
+      {
+        "netclass": "Board_52-Default",
+        "pattern": "Board_52-Net-(J1-Pin_2)"
+      },
+      {
+        "netclass": "Board_52-Default",
+        "pattern": "Board_52-Net-(J2-Pin_3)"
+      },
+      {
+        "netclass": "Board_52-Default",
+        "pattern": "Board_52-Net-(J2-Pin_1)"
+      },
+      {
+        "netclass": "Board_52-Default",
+        "pattern": "Board_52-Net-(J1-Pin_1)"
+      },
+      {
+        "netclass": "Board_52-Power",
+        "pattern": "Board_52-Vcc+"
+      },
+      {
+        "netclass": "Board_52-Power",
+        "pattern": "Board_52-Vcc-"
+      },
+      {
+        "netclass": "Board_52-Power",
+        "pattern": "Board_52-GND"
+      },
+      {
+        "netclass": "Board_52-Power",
+        "pattern": "Board_52-GND1"
+      },
+      {
+        "netclass": "Board_53-Default",
+        "pattern": "Board_53-Net-(J1-Pin_2)"
+      },
+      {
+        "netclass": "Board_53-Default",
+        "pattern": "Board_53-Net-(J1-Pin_1)"
+      },
+      {
+        "netclass": "Board_53-Default",
+        "pattern": "Board_53-Net-(J2-Pin_1)"
+      },
+      {
+        "netclass": "Board_53-Default",
+        "pattern": "Board_53-Net-(J1-Pin_3)"
+      },
+      {
+        "netclass": "Board_53-Default",
+        "pattern": "Board_53-Net-(J2-Pin_2)"
+      },
+      {
+        "netclass": "Board_53-Default",
+        "pattern": "Board_53-Net-(J2-Pin_3)"
+      },
+      {
+        "netclass": "Board_53-Power",
+        "pattern": "Board_53-Vcc+"
+      },
+      {
+        "netclass": "Board_53-Power",
+        "pattern": "Board_53-Vcc-"
+      },
+      {
+        "netclass": "Board_53-Power",
+        "pattern": "Board_53-GND"
+      },
+      {
+        "netclass": "Board_53-Power",
+        "pattern": "Board_53-GND1"
       }
     ]
   },

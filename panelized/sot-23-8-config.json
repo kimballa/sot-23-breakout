@@ -2,7 +2,7 @@
     "layout": {
         "hspace": "2mm",
         "vspace": "2mm",
-        "rows": "5",
+        "rows": "6",
         "cols": "7"
     },
     "tabs": {
@@ -22,7 +22,7 @@
     "text": {
         "type": "simple",
         "voffset": "2.5mm",
-        "text": "SOT-23-8 BREAKOUT - REV 1"
+        "text": "SOT-23-8 BREAKOUT - REV 2"
     },
     "post": {
         "millradius": "1mm"
